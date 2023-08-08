@@ -19,7 +19,7 @@ A software GPIO driver task function that simulates a fairly advanced hardware P
 
 # Light Sequencer - `soft/src/twinkle.c`
 
-A PWM driver task function that sets the brightness of multiple LEDs.
+A PWM driver library that sets the brightness of multiple LEDs.
 
 1. Configured statically by `#include` of a configuration file - see `soft/etc/twinkle.config` for example
 2. Theoretically manages any number of PWMs attached to LEDs
