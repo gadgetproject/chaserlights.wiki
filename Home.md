@@ -1,3 +1,3 @@
 # Developer's Notes
-* [Toolchain](toolchain)
-* [Micronucleus](micronucleus)
+* [Toolchain](Development-Toolchain)
+* [Micronucleus](Micronucleus-Bootloader)
