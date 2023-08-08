@@ -12,7 +12,7 @@ A fairly standard round-robin 'main loop' function scheduler with two notable ex
 
 A software GPIO driver task function that simulates a fairly advanced hardware PWM block.
 
-1. Configured statically by `#include` of a configuration file - see `etc/pwm.config` for example
+1. Configured statically by `#include` of a configuration file - see `soft/etc/pwm.config` for example
 2. Theoretically manages any number of GPIO pins
 3. Fixed pulse frequency 62.5Hz
 4. 16 physical pulse widths available (including 0% and 100% duty) mapped to 256 logical pulse widths 
@@ -21,6 +21,6 @@ A software GPIO driver task function that simulates a fairly advanced hardware P
 
 A PWM driver task function that sets the brightness of multiple LEDs.
 
-1. Configured statically by `#include` of a configuration file - see `etc/twinkle.config` for example
+1. Configured statically by `#include` of a configuration file - see `soft/etc/twinkle.config` for example
 2. Theoretically manages any number of PWMs attached to LEDs
 3. Abstracts light control with a *position* (0..255) and *brightness* (0..255) paradigm that selects which LEDs are illuminated and how strongly.
