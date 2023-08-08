@@ -15,3 +15,11 @@ sudo udevadm control -R
 cd chaserlights/soft
 make clean flash
 ```
+
+# Unit Test
+```
+sudo apt install build-essential ruby
+sudo gem install ceedling
+cd chaserlights/soft/test
+ceedling clean test:all
+```
